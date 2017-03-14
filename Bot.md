@@ -37,9 +37,13 @@ Botに必要な要素人からのお願いの意図（Intent）を把握する�
 
 
 ## Amazon Lex
+音声とテキストを使用するあらゆるアプリケーションの会話型インタフェースを構築するためのAWSサービス
 
-- Amazon echo の中身
-- Lambdaと統合してる 
+- Amazon echo の中身？
+- 2017.01段階でプレビュー版
+- Webアプリやモバイルの他にもFacebook Messenger等のサードパーティのチャットプラットフォームにも組み込み可能
+- バックエンドはLambdaやDynamoDBなどAWSの様々なリソースに渡す事ができる
+- Lambdaと統合してて、Lambdaを通じてSaaSアプリにもつなげることが出来る
 
 ## Goole Cloud Natural Language API（まだβ版？）
 
@@ -48,9 +52,8 @@ Botに必要な要素人からのお願いの意図（Intent）を把握する�
 - Syntax（形態素解析、係り受け解析）
 
 
-
-## GitHub社製！ bot開発・実行フレームワーク「Hubot」
-
+## Hubot
+GitHub社製の bot開発・実行フレームワーク
 
 ### Hubotの特徴
 
@@ -62,7 +65,7 @@ Botに必要な要素人からのお願いの意図（Intent）を把握する�
 ### Hubotの構造
 
 - Robot…Hubot自身のコア。デフォルトでRedisやMongoDBに保存する機能あり。
-- Adapter…チャットツールと対話するためのもの。3rdParty製がそろってるし、自作も可能。
+- Adapter…チャットツールと対話するためのもの。サードパーティ製がそろってて自作も可能。
 - scripts…botの動作を規定する。Node.js上で動かす。
 
 
@@ -82,6 +85,9 @@ Botに必要な要素人からのお願いの意図（Intent）を把握する�
 	- http://jp.techcrunch.com/2016/09/20/20160919google-acquires-api-ai-a-company-helping-developers-build-bots-that-arent-awful-to-talk-to/
 - MicrosoftがBot Frameworkを推進、GoogleがAPI.aiを買収（2016.10）
 	- https://www.infoq.com/jp/news/2016/10/bot-framework-api-ai
+- [Developers.IO]Amazon Lexのプレビューが通ったので使ってみた（2017.01）
+	- http://dev.classmethod.jp/cloud/aws/first-impression-of-amazon-lex/
+- 
 
 
 
