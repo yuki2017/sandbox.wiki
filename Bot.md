@@ -24,6 +24,8 @@ Botに必要な要素人からのお願いの意図（Intent）を把握する�
 - 意図を表すいくつかの例文を与えることで学習し、例文と完全一致する文章でなくても意図をくみ取ってくれる、というのが最も重要な機能
 - Twitter LINE などのアダプターも充実
 - 日本語にも対応してるが、英語ほどではない
+- Api.aiがwit.ai と異なるのは「ドメイン」という概念。ドメインとは、すべてのApi.aiのアプリやデバイスで使用するために事前に定義された機能のパッケージ。
+- 音声アシスタントであるAmazonのEchoとMicrosoftのCortanaと統合することができる
 
 
 ## wit.ai
@@ -82,6 +84,8 @@ GitHub社製の bot開発・実行フレームワーク
 	- http://qiita.com/howdy39/items/a1aef86fef1ce1b6d778
 - 人工知能を無料でコードを書かずに作成できるapi.ai使ってみました【第１回】（2016.07）
 	- https://www.ptengine.jp/blog/index.php/make-ai-vol1/
+- 「会話型」はUIの最終形なのか？「api.ai」のCEOに聞く、IoTの未来
+	- https://www.webprofessional.jp/ilya-gelfenbeyn-ceo-of-api-ai-on-ai-and-the-iot/
 - 自然言語によるコンピューターとの会話を実現するAPI集のAPI.AIをGoogleが買収（2016.09）
 	- http://jp.techcrunch.com/2016/09/20/20160919google-acquires-api-ai-a-company-helping-developers-build-bots-that-arent-awful-to-talk-to/
 - 初年度のAlexa賞 – 250万米ドルを会話AI分野に投資（2016.09）
@@ -90,9 +94,10 @@ GitHub社製の bot開発・実行フレームワーク
 	- http://altarf.net/computer/%E6%8A%80%E8%A1%93%E7%9A%84%E3%81%AA%E3%83%9D%E3%82%A8%E3%83%A0/3485
 - MicrosoftがBot Frameworkを推進、GoogleがAPI.aiを買収（2016.10）
 	- https://www.infoq.com/jp/news/2016/10/bot-framework-api-ai
+- 誰でも簡単に人工知能を使えるサービスがヤバすぎる！（2016.10）
+	- http://programming-study.com/trouble/ai5/
 - [Developers.IO]Amazon Lexのプレビューが通ったので使ってみた（2017.01）
 	- http://dev.classmethod.jp/cloud/aws/first-impression-of-amazon-lex/
-
 
 ## api.ai を使ってみる
 
