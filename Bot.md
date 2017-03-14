@@ -17,11 +17,11 @@ Botに必要な要素人からのお願いの意図（Intent）を把握する�
 - ユーザは使い方を知らなくていい
 - マニュアルはいらない
 
-----
+
 
 ## api.ai
 
-----
+
 ## wit.ai
 
 - Facebook が買収
@@ -29,14 +29,14 @@ Botに必要な要素人からのお願いの意図（Intent）を把握する�
 - テキストの入力、音声認識の入力をサポート
 
 
-----
+
 ## Goole Cloud Natural Language API（まだβ版？）
 
 - Entities（固有表現抽出）
 - Sentiment（感情解析）
 - Syntax（形態素解析、係り受け解析）
 
-----
+
 
 ## GitHub社製！ bot開発・実行フレームワーク「Hubot」
 
@@ -54,7 +54,7 @@ Botに必要な要素人からのお願いの意図（Intent）を把握する�
 - Adapter…チャットツールと対話するためのもの。3rdParty製がそろってるし、自作も可能。
 - scripts…botの動作を規定する。Node.js上で動かす。
 
-----
+
 
 
 
