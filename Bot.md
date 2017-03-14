@@ -18,7 +18,6 @@ Botに必要な要素人からのお願いの意図（Intent）を把握する�
 - マニュアルはいらない
 
 
-
 ## api.ai
 
 - googleが買収（2016.09）
@@ -85,12 +84,22 @@ GitHub社製の bot開発・実行フレームワーク
 	- https://www.ptengine.jp/blog/index.php/make-ai-vol1/
 - 自然言語によるコンピューターとの会話を実現するAPI集のAPI.AIをGoogleが買収（2016.09）
 	- http://jp.techcrunch.com/2016/09/20/20160919google-acquires-api-ai-a-company-helping-developers-build-bots-that-arent-awful-to-talk-to/
-- 初年度のAlexa賞 – 250万米ドルを会話AI分野に投資
+- 初年度のAlexa賞 – 250万米ドルを会話AI分野に投資（2016.09）
 	- https://aws.amazon.com/jp/blogs/news/first-annual-alexa-prize-2-5-million-to-advance-conversational-ai/
+- api ai を使ってコードを書かずにbotを作る
+	- http://altarf.net/computer/%E6%8A%80%E8%A1%93%E7%9A%84%E3%81%AA%E3%83%9D%E3%82%A8%E3%83%A0/3485
 - MicrosoftがBot Frameworkを推進、GoogleがAPI.aiを買収（2016.10）
 	- https://www.infoq.com/jp/news/2016/10/bot-framework-api-ai
 - [Developers.IO]Amazon Lexのプレビューが通ったので使ってみた（2017.01）
 	- http://dev.classmethod.jp/cloud/aws/first-impression-of-amazon-lex/
+
+
+## api.ai を使ってみる
+
+- GoogleのOAuth認証ですぐ登録（http://api.ai）
+- Agent名、Agentタイプ（public、private）、言語を選択
+- Entities を登録（西武、巨人）
+- Intent を登録
 
 
 
