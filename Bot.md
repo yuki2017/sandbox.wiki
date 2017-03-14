@@ -21,7 +21,7 @@ Botに必要な要素人からのお願いの意図（Intent）を把握する�
 
 ## api.ai
 
-- gooleが買収
+- googleが買収（2016.09）
 - 意図を表すいくつかの例文を与えることで学習し、例文と完全一致する文章でなくても意図をくみ取ってくれる、というのが最も重要な機能
 - Twitter LINE などのアダプターも充実
 - 日本語にも対応してるが、英語ほどではない
@@ -29,7 +29,7 @@ Botに必要な要素人からのお願いの意図（Intent）を把握する�
 
 ## wit.ai
 
-- Facebook が買収
+- Facebook が買収（2015.01）
 - wit.ai は自作の人工知能、ボットを作成することができるサービス
 - テキストの入力、音声認識の入力をサポート
 - 機能的にはapi.aiと近しい
@@ -73,6 +73,8 @@ GitHub社製の bot開発・実行フレームワーク
 
 - GitHub社謹製！ bot開発・実行フレームワーク「Hubot」（2014.05）
 	- http://gihyo.jp/dev/serial/01/hubot/0001
+- Facebook: 自然言語解析ソフトの「Wit.ai」を買収（2015.01）
+	- http://businessnewsline.com/news/201501070159130000.html
 - ブラウザだけで完結する「bot開発環境」を無償提供した「Meya.ai」は、ボットのホスティングまで可能！（2016.04）
 	- http://plus.appgiga.jp/masatolan/2016/04/13/56914/
 - 現在のAI技術を前提にあらためてBotによるIoTアプリの可能性を考えてみた（2016.07）
@@ -81,13 +83,18 @@ GitHub社製の bot開発・実行フレームワーク
 	- http://qiita.com/howdy39/items/a1aef86fef1ce1b6d778
 - 人工知能を無料でコードを書かずに作成できるapi.ai使ってみました【第１回】（2016.07）
 	- https://www.ptengine.jp/blog/index.php/make-ai-vol1/
-- 自然言語によるコンピューターとの会話を実現するAPI集のAPI.AIをGoogleが買収
+- 自然言語によるコンピューターとの会話を実現するAPI集のAPI.AIをGoogleが買収（2016.09）
 	- http://jp.techcrunch.com/2016/09/20/20160919google-acquires-api-ai-a-company-helping-developers-build-bots-that-arent-awful-to-talk-to/
+- 初年度のAlexa賞 – 250万米ドルを会話AI分野に投資
+	- https://aws.amazon.com/jp/blogs/news/first-annual-alexa-prize-2-5-million-to-advance-conversational-ai/
 - MicrosoftがBot Frameworkを推進、GoogleがAPI.aiを買収（2016.10）
 	- https://www.infoq.com/jp/news/2016/10/bot-framework-api-ai
 - [Developers.IO]Amazon Lexのプレビューが通ったので使ってみた（2017.01）
 	- http://dev.classmethod.jp/cloud/aws/first-impression-of-amazon-lex/
-- 
+
+
+
+
 
 
 
