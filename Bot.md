@@ -98,6 +98,13 @@ twitter、api ai 、heroku だけでプログラムレスなTwitterBotが簡単�
 - twitter developer にて登録したアプリのTokenやSecretKeyなどをコピペ
 - deploy を押す
 
+## BOTの準備でがんばんなきゃいけないこと
+結局プログラムレスで作れる環境ができてもちゃんとしたBOTにするにはデータが必要。
+
+- Entities、Intent の登録（ベースとなる辞書を0からつくる？or どっかしらの情報を分解整理して突っ込む？）
+- training による Intent、Entities の拡張（ためしに叩きまくって制度をあげる）
+
+
 ## リンク集
 
 - GitHub社謹製！ bot開発・実行フレームワーク「Hubot」（2014.05）
