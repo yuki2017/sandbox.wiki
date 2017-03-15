@@ -70,6 +70,34 @@ GitHub社製の bot開発・実行フレームワーク
 - scripts…botの動作を規定する。Node.js上で動かす。
 
 
+## とりあえずapi.ai を使ってTwitterBotをつくってみる
+twitter、api ai 、heroku だけでプログラムレスなTwitterBotが簡単に作れる。
+下記のようなことをすると、そのtwitterアカウントに「日ハムがすき」ってメンション送ればレスがくる。
+
+### twitter
+
+- bot用のアカウントをつくる
+- twitter developer にてアプリ登録する
+- heroku の callbackURL を登録する（あとで）
+
+### api.ai
+
+- http://api.ai へGO
+- GoogleのOAuth認証ですぐ登録
+- Agent名、Agentタイプ（public、private）、言語を選択
+- Entities を登録（日ハム、巨人）
+- Intent を登録（私は日ハムがすきです）
+- Integrate で twitterを選択
+- twitter developer にて登録したアプリのTokenやSecretKeyなどをコピペ
+- deploy to Heroku ボタンを押す
+
+### heroku
+
+- api.ai の Herokuボタンで自動的に遷移
+- アカウントを作成する
+- twitter developer にて登録したアプリのTokenやSecretKeyなどをコピペ
+- deploy を押す
+
 ## リンク集
 
 - GitHub社謹製！ bot開発・実行フレームワーク「Hubot」（2014.05）
@@ -98,32 +126,6 @@ GitHub社製の bot開発・実行フレームワーク
 	- http://programming-study.com/trouble/ai5/
 - [Developers.IO]Amazon Lexのプレビューが通ったので使ってみた（2017.01）
 	- http://dev.classmethod.jp/cloud/aws/first-impression-of-amazon-lex/
-
-## api.ai を使ってTwitterBotをつくってみる
-
-### twitter
-
-- bot用のアカウントをつくる
-- twitter developer にてアプリ登録する
-- heroku の callbackURL を登録する（あとで）
-
-### api.ai
-
-- http://api.ai へGO
-- GoogleのOAuth認証ですぐ登録
-- Agent名、Agentタイプ（public、private）、言語を選択
-- Entities を登録（日ハム、巨人）
-- Intent を登録（私は日ハムがすきです）
-- Integrate で twitterを選択
-- twitter developer にて登録したアプリのTokenやSecretKeyなどをコピペ
-- deploy to Heroku ボタンを押す
-
-### heroku
-
-- api.ai の Herokuボタンで自動的に遷移
-- アカウントを作成する
-- twitter developer にて登録したアプリのTokenやSecretKeyなどをコピペ
-- deploy を押す
 
 
 
